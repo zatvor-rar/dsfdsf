@@ -1,0 +1,11 @@
+App(
+    appid="chord_pad",
+    name="Chord Pad",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="chord_pad_app",
+    stack_size=2 * 1024,
+    requires=["gui"],
+    fap_category="Media",
+    fap_version="1.0",
+    fap_icon="icon.png",
+)
